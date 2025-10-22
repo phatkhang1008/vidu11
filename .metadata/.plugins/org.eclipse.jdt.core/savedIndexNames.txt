@@ -1,0 +1,15 @@
+INDEX VERSION 1.134+C:\Users\KHANG NGUYEN\eclipse-workspace\vidu11\.metadata\.plugins\org.eclipse.jdt.core
+3630478642.index
+659628582.index
+350886874.index
+3804167409.index
+918182572.index
+956124096.index
+1865797976.index
+3412347489.index
+1020208805.index
+1152165067.index
+725706833.index
+1311074301.index
+2388344063.index
+3428290251.index
